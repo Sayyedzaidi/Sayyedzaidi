@@ -12,7 +12,6 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Sayyedzaidi">github.com/Sayyedzaidi</a> &nbsp;/&nbsp; 
-  <a href="https://linkedin.com">linkedin</a> &nbsp;/&nbsp; 
+  <a href="https://github.com/Sayyedzaidi">github.com/Sayyedzaidi</a> &nbsp;/&nbsp;  
   <a href="https://github.com/Sayyedzaidi">mumbai, india</a>
 </p>
